@@ -25,6 +25,10 @@ Tools that help get video from your cameras into Frigate, or change how Frigate'
 
 [reostream](https://github.com/VoltTech21/reostream) is a proxy for Reolink cameras that pulls video over Reolink's own protocol (the one the Reolink app and NVR use) instead of the camera's RTSP server, and serves it back as RTSP for go2rtc and Frigate. It helps models whose RTSP stream smears, drops frames or loses full resolution, and supports two-way talk.
 
+### [rust2rtc](https://github.com/kiddyfurby/rust2rtc)
+
+[rust2rtc](https://github.com/kiddyfurby/rust2rtc) is a pure-Rust drop-in replacement for `go2rtc` built for lower RAM and CPU usage, with an integrated SIP bridge for [ESPHome Intercom](https://github.com/n-IA-hane/esphome-intercom) and VoIP phones, plus lightweight in-process MP4 recording (via an `ffmpeg` shim) instead of spawning per-camera FFmpeg processes.
+
 ### [Scrypted - Frigate bridge plugin](https://github.com/apocaliss92/scrypted-frigate-bridge)
 
 [Scrypted - Frigate bridge](https://github.com/apocaliss92/scrypted-frigate-bridge) is a plugin that allows you to ingest Frigate detections, motion, videoclips on Scrypted as well as provide templates to export rebroadcast configurations on Frigate.
